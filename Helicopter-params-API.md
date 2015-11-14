@@ -1,6 +1,6 @@
 
-Situation | Status code
----- | ----
+Type | Parameter Name | Description
+---- | ----| ---
 All good, valid response + data | **200**
 Invalid API end-point (bad url) | **404**
 Invalid Arguments in the POST body | **400**
