@@ -20,10 +20,10 @@ int8_t |  _rsc_ramp_time  | Time in seconds for the output to the main rotor's E
 int8_t |  _rsc_runup_time  | Time in seconds for the main rotor to reach full speed.  Must be longer than _rsc_ramp_time
 int8_t |  _tail_ramp_time  | Time in seconds for the output to the main rotor's ESC to reach full speed
 int16_t |  _land_collective_min  | Minimum collective when landed or landing
-float  |    _rollFactor[HELI_NUM_SWASHPLATE_SERVOS]  | Roll factor of each servo for calculating roll output of rotors
-float  |    _pitchFactor[HELI_NUM_SWASHPLATE_SERVOS]  | Pitch factor of each servo for calculating pitch output of rotors
-float |  _collectiveFactor[HELI_NUM_SWASHPLATE_SERVOS]  | Collective Pitch factor of each servo for rotors
-float |  _collectiveFactorUpper[HELI_NUM_SWASHPLATE_SERVOS]  | Collective Pitch factor of each servo for upper rotor
+float  |    _rollFactor[4]  | Roll factor of each servo for calculating roll output of rotors
+float  |    _pitchFactor[4]  | Pitch factor of each servo for calculating pitch output of rotors
+float |  _collectiveFactor[4]  | Collective Pitch factor of each servo for rotors
+float |  _collectiveFactorUpper[4]  | Collective Pitch factor of each servo for upper rotor
 float |  _roll_scaler  | scaler to convert roll input from radio (i.e. -4500 ~ 4500) to max roll range
 float |  _pitch_scaler  | scaler to convert pitch input from radio (i.e. -4500 ~ 4500) to max pitch range
 float |  _collective_scalar  | collective scalar to convert pwm form (i.e. 0 ~ 1000) passed in to actual servo range (i.e 1250~1750 would be 500)
@@ -37,6 +37,7 @@ float |  _rsc_runup_increment  | the amount we can increase the rotor's estimate
 float |  _rotor_speed_estimate  | estimated speed of the main rotor (0~1000)
 float |  _tail_ramp_increment  | the amount we can increase the rotor output during each iteration
 float |  _tail_out  | latest output sent to the main rotor or an estimate of the rotors actual speed (whichever is higher) (0 ~ 1000)
+
 Invalid API end-point (bad url) |  404 
 Invalid Arguments in the POST body |  400 
 Invalid content-type |  415 
