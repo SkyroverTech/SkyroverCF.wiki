@@ -2,7 +2,7 @@
 Type | Parameter Name | Description
 ---- | ----| ---
 All good, valid response + data | **200**
-int16_t |** _servo1_pos **| Angular location of swash servo #1
+int16_t | _servo1_pos | Angular location of swash servo #1
 int16_t |** _servo2_pos **| Angular location of swash servo #2
 int16_t |** _servo3_pos **| Angular location of swash servo #3
 int16_t |** _servo4_pos **| Angular location of swash servo #4
