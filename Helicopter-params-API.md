@@ -37,7 +37,6 @@ float |  _rsc_runup_increment  | the amount we can increase the rotor's estimate
 float |  _rotor_speed_estimate  | estimated speed of the main rotor (0~1000)
 float |  _tail_ramp_increment  | the amount we can increase the rotor output during each iteration
 float |  _tail_out  | latest output sent to the main rotor or an estimate of the rotors actual speed (whichever is higher) (0 ~ 1000)
-
 Invalid API end-point (bad url) |  404 
 Invalid Arguments in the POST body |  400 
 Invalid content-type |  415 
