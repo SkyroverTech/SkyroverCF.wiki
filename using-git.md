@@ -10,9 +10,9 @@ git checkout -b <branch>
 #####更新分支
 完整的指令序列为：
 ```
-git pull
 git checkout <branch>
-git rebase master
+git pull origin <branch>
+[git rebase master]
 git add *
 git commit -m "something"
 git push origin <branch>
